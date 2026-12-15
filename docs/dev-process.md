@@ -244,3 +244,13 @@ directory layout. No application code yet — `frontend/` and `backend/` are emp
 awaiting implementation handoff to astra (Codex `gpt-6-astra`) per the spec's phasing
 (§7): MVP is replay-only mode against a redacted demo fixture, before any live
 generation is attempted.
+
+## 2026-12-15 · v0.3.1 dependency review
+
+Reviewed the two ESLint trees for issue #15. Both allowed a patched cross-spawn
+without an override or a change to ESLint. The lockfile root versions also
+lagged behind the package manifests. Both pairs now agree with VERSION.
+Reproduce the dependency check in each service with `npm ci`,
+`npm explain cross-spawn` and `npm ls --omit=dev`. The development tree
+selects 7.1.2 and the production tree excludes it. No fixture, runtime logic
+or reviewer configuration changed.

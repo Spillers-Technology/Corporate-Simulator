@@ -5,6 +5,13 @@ All notable changes to this project are documented here. Format loosely follows
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-15
+
+### Security
+- Update the development-only `cross-spawn` dependency from 7.0.6 to 7.1.2 in
+  both ESLint trees. Run `npm ci` in each service to refresh local tooling.
+  Production installs omit this package.
+
 ### Changed
 - Landing page (`site/`) is more product-forward and now shows screenshots of the
   synthetic demo.
